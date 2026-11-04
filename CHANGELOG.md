@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.12.1 (2026-11-04)
+
+- The builder prompt now says to edit files only with `patch` and `write_file`. In a sweep with 12
+  builders, 4 tried to edit through a Python script in `execute_code`. That raised an approval
+  prompt nobody could answer in a child run; it timed out and those builders changed nothing. Shell
+  writes also bypass the write_scope guard. After a retry with only the file tools, all 4 finished.
+
 ## 0.12.0 (2026-10-23)
 
 Measured over 7 days of lead sessions (611 turns, 38 nudges shown): 1 of 38 nudges was followed by
