@@ -43,3 +43,4 @@ The plugin exists for two goals, and every change has to serve them:
   `requires_hermes` when the plugin starts to need a newer surface, and move the CI pin with it.
 - US English for docs, comments and messages. No private paths, hostnames, credentials or
   telemetry.
+- Read CONSTRAINTS.md before writing code. Never weaken it to make a change pass; tightening is fine.
